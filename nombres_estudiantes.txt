@@ -1,0 +1,3 @@
+nombre	apellido	cedula
+jail 	sanchez 	c.i:31.267.026
+jose 	mendoza 	c.i:31.195.632
